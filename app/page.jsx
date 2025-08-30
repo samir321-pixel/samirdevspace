@@ -1,6 +1,6 @@
 import React from "react";
 import { FiDownload } from "react-icons/fi";
-
+import { SpeedInsights } from "@vercel/speed-insights/next"
 //components
 import Social from "@/components/Social";
 import Stats from "@/components/Stats";
