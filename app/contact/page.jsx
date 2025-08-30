@@ -10,7 +10,7 @@ const info = [
         icon: <FaPhoneAlt />,
         title: "Phone",
         description: profile.phone,
-
+        link: `https://wa.me/${profile.phone.replace(/\D/g, "")}`, // WhatsApp link
     },
     {
         icon: <FaEnvelope />,
@@ -64,7 +64,12 @@ const Contact = () => {
                                     <div className="flex-1">
                                         <p className="text-white/60">{item.title}</p>
                                         {item.link ? (
-                                            <a href={item.link} className="text-xl text-accent hover:underline">
+                                            <a
+                                                href={item.link}
+                                                className="text-xl text-accent hover:underline"
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                            >
                                                 {item.description}
                                             </a>
                                         ) : (
