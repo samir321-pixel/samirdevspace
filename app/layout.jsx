@@ -4,6 +4,7 @@ import Header from "../components/Header";
 import PageTransition from "../components/pageTransition";
 import StairTransition from "@/components/StairTransition";
 import profile from "../src/config/profile.json";
+import { Analytics } from "@vercel/analytics/next"
 
 const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],

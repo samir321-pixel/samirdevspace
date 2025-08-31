@@ -4,9 +4,9 @@ from enum import Enum, auto
 
 
 class NotificationType(Enum):
-    EMAIL = auto()
-    SMS = auto()
-    PUSH = auto()
+    EMAIL = "EMAIL"
+    SMS = "SMS"
+    PUSH = "PUSH"
 
 
 # Step 2: Base strategy interface
